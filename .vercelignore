@@ -1,0 +1,68 @@
+# Node modules
+node_modules
+.pnp
+.pnp.js
+
+# Testing
+coverage
+*.log
+
+# Next.js
+.next/
+out/
+build
+dist
+
+# Misc
+.DS_Store
+*.pem
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local env files
+.env
+.env*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vercel
+.vercel
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+
+# Development scripts
+scripts/
+*.sh
+*.pid
+
+# Logs
+dev.log
+server.log
+tracking-service.log
+
+# Database (local)
+db/
+prisma/*.db
+prisma/*.db-journal
+
+# Uploads (local)
+upload/
+
+# Mini services (will be deployed separately)
+mini-services/node_modules
+mini-services/.next
+mini-services/dist
+mini-services/*.log
+mini-services/*.pid
